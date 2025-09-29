@@ -1,0 +1,5 @@
+{
+  "name": "Análisis PESTEL",
+  "description": "Una aplicación web interactiva que ayuda a los estudiantes a desarrollar un análisis PESTEL para sus proyectos, con sugerencias generadas por IA de Gemini para facilitar la lluvia de ideas y asegurar una cobertura completa de todos los factores.",
+  "requestFramePermissions": []
+}
